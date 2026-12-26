@@ -1,0 +1,5 @@
+# 本地实际配置文件按平台生成，不提交到 Git
+presets/*.env
+secrets/*.env
+*.p12
+*.p8
